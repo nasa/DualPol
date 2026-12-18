@@ -7,7 +7,7 @@ DualPol Installation
 DualPol works under Python 2.7  and 3.4-3.6 on most Mac/Linux setups. Windows installation and other Python versions are currently untested.
 
 In the main source directory:  
-`python setup.py install`
+`pip install .`
 
 The following dependencies need to be installed first:
 
